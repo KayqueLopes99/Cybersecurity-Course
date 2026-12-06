@@ -1,0 +1,2 @@
+## Fundamentos de Segurança Cibernética
+- Você explorará os oito domínios de segurança do Certified Information Systems Security Professional (CISSP), várias estruturas e controles de segurança, bem como um modelo básico de segurança chamado tríade de confidencialidade, integridade e disponibilidade (CIA). Você também conhecerá algumas ferramentas comuns utilizadas por analistas de segurança que ajudam a proteger tanto as organizações quanto as pessoas.
